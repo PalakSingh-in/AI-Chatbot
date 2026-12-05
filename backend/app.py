@@ -78,7 +78,9 @@ app.register_blueprint(
 
 @app.route("/")
 def home():
-    return render_template("index.html")
+    return jsonify({
+        "message": "AI Chatbot backend is running!"
+    }), 200
 
 
 if __name__ == "__main__":
